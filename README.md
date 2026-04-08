@@ -1,0 +1,2 @@
+# GreatRole
+Greatrole项目旨在让Minecraft玩家在孤独的世界中获得一个有感情的虚拟朋友
